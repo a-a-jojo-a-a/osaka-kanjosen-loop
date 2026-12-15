@@ -17,7 +17,7 @@
 ## ビルドと実行
 
 ```
-gcc -Wall -o route main.c
+gcc -Wall -o route exact1.c
 ./route
 ```
 
